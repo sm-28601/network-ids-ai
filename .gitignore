@@ -1,13 +1,19 @@
-.venv/
-__pycache__/
-*.pyc
+# Local datasets and generated capture files
+data/
 
-data/raw/
-data/processed/
-
+# Trained artifacts and experiment tracking outputs
 models/
+mlruns/
+mlruns.db
+results/
 logs/
 
-.ipynb_checkpoints/
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
 
-.env
+# Local tooling and notebook checkpoints
+.ipynb_checkpoints/
+.pytest_cache/
